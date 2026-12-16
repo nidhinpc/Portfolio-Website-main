@@ -22,6 +22,7 @@ import "./styles/style.css";
 import "./styles/App.css";
 import "./styles/index.css";
 import "./styles/premium.css";
+import "./styles/story.css";
 
 const CustomCursor = () => {
   const cursorX = useMotionValue(-100);
