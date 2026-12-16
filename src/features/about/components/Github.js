@@ -9,10 +9,13 @@ function Github() {
         Days I <strong className="purple">Code</strong>
       </h1>
       <GitHubCalendar
-        username="CodeXahmar"
+        username="nidhinpc"
         blockSize={15}
         blockMargin={5}
-        color="#c084f5"
+        colorScheme="dark"
+        theme={{
+          dark: ["rgba(255, 255, 255, 0.06)", "#2e1065", "#5b21b6", "#8b5cf6", "#c084fc"],
+        }}
         fontSize={16}
       />
     </Row>
