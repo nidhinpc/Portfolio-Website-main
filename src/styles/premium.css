@@ -1,0 +1,299 @@
+/*
+ * Dark premium polish layer.
+ * Imported last so it refines the existing theme without rewriting the
+ * 1,400-line legacy stylesheet. The goal is restraint: a deeper neutral
+ * background, softer violet accents, calmer motion, and clearer focus.
+ */
+
+:root {
+  --primary: #a78bfa;
+  --primary-color: #a78bfa;
+  --primary-glow: rgba(167, 139, 250, 0.32);
+  --secondary: #818cf8;
+  --secondary-color: #818cf8;
+  --accent: #e879f9;
+  --bg-dark: #070711;
+  --bg-color: #070711;
+  --bg-card: rgba(255, 255, 255, 0.035);
+  --glass-border: rgba(255, 255, 255, 0.09);
+  --text-main: #f4f4f5;
+  --text-primary: #f4f4f5;
+  --text-dim: #a1a1aa;
+  --nav-bg: rgba(7, 7, 17, 0.78);
+  --premium-shadow: 0 24px 60px rgba(0, 0, 0, 0.38);
+  --premium-radius: 20px;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root,
+.App {
+  background-color: var(--bg-dark) !important;
+  color: var(--text-main) !important;
+}
+
+body {
+  font-feature-settings: "ss01" on, "cv11" on;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(167, 139, 250, 0.42);
+  color: #fff;
+}
+
+/* Keep the custom ring as an accent; never hide the native cursor. */
+.App,
+.App a,
+.App button {
+  cursor: auto;
+}
+
+.App a,
+.App button,
+.App [role="button"] {
+  cursor: pointer;
+}
+
+.custom-cursor {
+  opacity: 0.55;
+}
+
+@media (pointer: coarse) {
+  .custom-cursor {
+    display: none;
+  }
+}
+
+/* Visible keyboard focus, which the legacy styles removed. */
+:focus-visible {
+  outline: 2px solid var(--primary) !important;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Calmer, more premium surfaces. */
+.glass-card,
+.fact-glass-card,
+.project-card-view,
+.blog-card-view,
+.quote-card-view,
+.metric-card {
+  background: linear-gradient(
+    160deg,
+    rgba(255, 255, 255, 0.055),
+    rgba(255, 255, 255, 0.02)
+  ) !important;
+  border: 1px solid var(--glass-border) !important;
+  border-radius: var(--premium-radius) !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.26) !important;
+  backdrop-filter: blur(14px) saturate(140%) !important;
+}
+
+.glass-card:hover,
+.fact-glass-card:hover,
+.project-card-view:hover,
+.blog-card-view:hover,
+.metric-card:hover {
+  border-color: rgba(167, 139, 250, 0.38) !important;
+  box-shadow: var(--premium-shadow) !important;
+  transform: translateY(-4px) !important;
+}
+
+/* Navigation: quieter glass, smaller type, thinner progress line. */
+.navbar,
+.sticky {
+  background: var(--nav-bg) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+  backdrop-filter: blur(18px) saturate(150%) !important;
+  box-shadow: none !important;
+  font-size: 1rem !important;
+}
+
+.navbar-nav .nav-link {
+  color: rgba(244, 244, 245, 0.82) !important;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus-visible {
+  color: #fff !important;
+}
+
+.navbar-nav .nav-item a::after {
+  height: 2px;
+  background: var(--primary);
+}
+
+.page-progress-bar {
+  height: 2px;
+  box-shadow: none;
+}
+
+/* Hero type scales with the viewport instead of a fixed 3.5rem. */
+.home-content {
+  padding-top: clamp(7rem, 14vh, 10rem) !important;
+}
+
+.heading-name {
+  font-size: clamp(2.35rem, 6vw, 4.25rem) !important;
+  line-height: 1.04;
+  letter-spacing: -0.035em !important;
+  padding-left: 0 !important;
+}
+
+.heading {
+  font-size: clamp(1.9rem, 4vw, 2.75rem) !important;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  padding-left: 0 !important;
+}
+
+.home-header .type-wrapper,
+.home-header .hero-copy,
+.home-header .hero-stats,
+.home-header .hero-actions {
+  padding-left: 0 !important;
+}
+
+.hero-actions {
+  flex-wrap: wrap;
+}
+
+.hero-actions .glass-card {
+  border-radius: 999px !important;
+  font-size: 1rem !important;
+  padding: 0.85rem 1.6rem !important;
+}
+
+.hero-actions .glass-card:hover {
+  transform: translateY(-2px) !important;
+}
+
+.Typewriter__wrapper {
+  color: var(--text-main);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* Section rhythm and readable body copy. */
+.project-section,
+.about-section,
+.resume-section {
+  padding-top: clamp(4.5rem, 10vh, 7rem) !important;
+  padding-bottom: clamp(4rem, 9vh, 6rem) !important;
+}
+
+.project-heading {
+  letter-spacing: -0.025em;
+}
+
+.card-text,
+.home-about-body,
+.footer-body {
+  color: var(--text-dim) !important;
+  line-height: 1.75;
+}
+
+.card-img-top,
+.blog-img {
+  border-radius: calc(var(--premium-radius) - 6px) !important;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #8b5cf6, #6366f1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 999px !important;
+  box-shadow: 0 12px 28px rgba(99, 102, 241, 0.28) !important;
+  font-weight: 600;
+  padding: 0.65rem 1.35rem !important;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.footer {
+  background: rgba(255, 255, 255, 0.02) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+}
+
+/* Subtler scrollbar. */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(167, 139, 250, 0.45);
+  border: 2px solid var(--bg-dark);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(167, 139, 250, 0.7);
+}
+
+/* Mobile: remove the fixed left offsets that squeezed the hero. */
+@media (max-width: 767px) {
+  .home-content {
+    padding-top: 6.5rem !important;
+    text-align: left;
+  }
+
+  .home-header {
+    padding-top: 1.5rem !important;
+  }
+
+  .navbar {
+    padding: 0.65rem 1rem !important;
+    font-size: 1.05rem !important;
+  }
+
+  .navbar-collapse {
+    background: rgba(7, 7, 17, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 16px;
+    margin-top: 0.75rem;
+    padding: 0.75rem;
+  }
+
+  .navbar-nav .nav-item {
+    margin-left: 0;
+  }
+
+  .hero-actions .glass-card {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+}
+
+/* Respect users who prefer less motion. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .custom-cursor {
+    display: none;
+  }
+}

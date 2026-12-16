@@ -2,7 +2,7 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import Particle from "../../../components/common/Particle";
 import Aboutcard from "./AboutCard";
-import laptopImg from "../../../assets/about.png";
+import laptopImg from "../../../Assets/about.png";
 
 import { motion } from "framer-motion";
 

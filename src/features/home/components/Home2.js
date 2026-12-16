@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import homeLogo from "../../../assets/home-main.png";
+import homeLogo from "../../../Assets/home-main.png";
 import {
   AiFillGithub,
   AiFillInstagram,

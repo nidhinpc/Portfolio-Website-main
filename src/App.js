@@ -21,6 +21,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "./styles/style.css";
 import "./styles/App.css";
 import "./styles/index.css";
+import "./styles/premium.css";
 
 const CustomCursor = () => {
   const cursorX = useMotionValue(-100);
@@ -106,8 +107,7 @@ function App() {
         className="App" 
         id={load ? "no-scroll" : "scroll"} 
         style={{ 
-          cursor: "none",
-          backgroundColor: "#030014", /* Hardcoded safety */
+          backgroundColor: "#070711",
           minHeight: "100vh"
         }}
       >
