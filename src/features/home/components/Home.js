@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import myImg from "../../../assets/avatar.png";
+import myImg from "../../../Assets/avatar.png";
 import Tilt from "react-parallax-tilt";
 import Particle from "../../../components/common/Particle";
 import Home2 from "./Home2";
@@ -40,7 +40,7 @@ function Home() {
                   <span style={{ color: "white", opacity: 0.9 }}>I am </span>
                   <strong
                     className="purple"
-                    style={{ textShadow: "0 0 20px rgba(192, 132, 252, 0.4)" }}
+                    style={{ textShadow: "0 0 24px rgba(167, 139, 250, 0.28)" }}
                   >
                     Nidhin PC
                   </strong>
@@ -57,6 +57,7 @@ function Home() {
                 </motion.div>
 
                 <motion.p
+                  className="hero-copy"
                   style={{
                     paddingLeft: "50px",
                     color: "rgba(255, 255, 255, 0.7)",
@@ -77,6 +78,7 @@ function Home() {
 
                 {/* Hero Stats/Badges */}
                 <motion.div
+                  className="hero-stats"
                   style={{
                     paddingLeft: "50px",
                     display: "flex",
@@ -137,6 +139,7 @@ function Home() {
                 </motion.div>
 
                 <motion.div
+                  className="hero-actions"
                   initial={{ opacity: 0, y: 50 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{
@@ -188,7 +191,7 @@ function Home() {
             </Col>
 
             <Col md={5} style={{ paddingBottom: 20 }}>
-              <Tilt tiltMaxAngleX={20} tiltMaxAngleY={20} scale={1.1}>
+              <Tilt tiltMaxAngleX={8} tiltMaxAngleY={8} scale={1.02}>
                 <motion.div
                   initial={{ opacity: 0, scale: 0.5, rotate: 10 }}
                   animate={{ opacity: 1, scale: 1, rotate: 0 }}
@@ -197,7 +200,7 @@ function Home() {
                   <img
                     src={myImg}
                     className="img-fluid"
-                    alt="avatar"
+                    alt="Portrait of Nidhin PC"
                     style={{
                       borderRadius: "50%",
                       border: "4px solid var(--primary-glow)",

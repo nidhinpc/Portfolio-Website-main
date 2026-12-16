@@ -4,13 +4,8 @@ import { motion } from "framer-motion";
 import { 
   Mail, 
   Send, 
-  User, 
-  MessageSquare, 
-  Tag, 
   Github,
   Linkedin,
-  Twitter,
-  Instagram,
   ArrowRight,
   Phone
 } from "lucide-react";

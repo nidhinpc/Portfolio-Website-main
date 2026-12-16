@@ -2,9 +2,9 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
 import Particle from "../../../components/common/Particle";
-import speedome from "../../../assets/Projects/speedome_app.png";
-import vitara from "../../../assets/Projects/vitara-app.png";
-import rootments from "../../../assets/Projects/rootments-app.png";
+import speedome from "../../../Assets/Projects/speedome_app.png";
+import vitara from "../../../Assets/Projects/vitara-app.png";
+import rootments from "../../../Assets/Projects/rootments-app.png";
 import { motion } from "framer-motion";
 
 function Projects() {

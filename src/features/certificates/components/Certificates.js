@@ -6,11 +6,11 @@ import { MdSchool, MdWork } from "react-icons/md";
 import { CertificateViewer } from "../../resume/components/SharedCertificateComponents";
 
 // Import Assets
-import bcaPdf from "../../../assets/educational/bca/university_certificate.pdf";
-import flutterPdf from "../../../assets/educational/course/android_flutter_app_development_certificate.pdf";
-import nactetPdf from "../../../assets/educational/course/NACTET.pdf";
-import corevantCert from "../../../assets/experience/corevant-exp-cert.pdf";
-import rootmentsCert from "../../../assets/experience/rootments-exp-cert.pdf";
+import bcaPdf from "../../../Assets/educational/bca/university_certificate.pdf";
+import flutterPdf from "../../../Assets/educational/course/android_flutter_app_development_certificate.pdf";
+import nactetPdf from "../../../Assets/educational/course/NACTET.pdf";
+import corevantCert from "../../../Assets/experience/corevant-exp-cert.pdf";
+import rootmentsCert from "../../../Assets/experience/rootments-exp-cert.pdf";
 
 function Certificates() {
   const [width, setWidth] = useState(1200);

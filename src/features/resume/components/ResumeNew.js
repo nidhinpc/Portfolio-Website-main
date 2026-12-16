@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Container, Row } from "react-bootstrap";
 import Button from "react-bootstrap/Button";
 import Particle from "../../../components/common/Particle";
-import pdf from "../../../assets/NidhinPcCV.pdf";
+import pdf from "../../../Assets/NidhinPcCV.pdf";
 import { AiOutlineDownload } from "react-icons/ai";
 import { 
   PdfViewer 
